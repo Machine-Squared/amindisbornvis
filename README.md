@@ -1,7 +1,5 @@
 # A Mind is Born visualizer
 
-
-
 ### Original Song
 
 A Mind is Born - Linus Akesson
